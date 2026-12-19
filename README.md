@@ -5,7 +5,7 @@
   <img width="100%" alt="winky4111 · Occupancy Prediction and World Models for Autonomous Driving" src="./assets/vision-light.svg">
 </picture>
 
-Hi, I’m **winky4111**. I study **occupancy prediction** and **world models for autonomous driving**.
+Hi, I’m **winky4111**, a graduate student researching **occupancy prediction** and **world models for autonomous driving**.
 
 Imagine a bus blocking the view of a pedestrian at a crosswalk. Can a model use earlier observations to infer where the pedestrian is now and predict which parts of the road they might occupy over the next few seconds?
 
