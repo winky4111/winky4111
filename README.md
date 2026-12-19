@@ -1,6 +1,8 @@
 <p align="right"><strong>English</strong> &nbsp;|&nbsp; <a href="https://github.com/winky4111/winky4111/blob/main/README.zh-CN.md">简体中文</a></p>
 
 <picture>
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="./assets/motion-dark.svg">
+  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: no-preference)" srcset="./assets/motion-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/vision-dark.svg">
   <img width="100%" alt="winky4111 · Occupancy Prediction and World Models for Autonomous Driving" src="./assets/vision-light.svg">
 </picture>

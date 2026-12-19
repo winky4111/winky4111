@@ -1,6 +1,8 @@
 <p align="right"><a href="https://github.com/winky4111">English</a> &nbsp;|&nbsp; <strong>简体中文</strong></p>
 
 <picture>
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="./assets/motion-zh-dark.svg">
+  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: no-preference)" srcset="./assets/motion-zh-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/vision-zh-dark.svg">
   <img width="100%" alt="winky4111 · 占据预测与自动驾驶世界模型" src="./assets/vision-zh-light.svg">
 </picture>
