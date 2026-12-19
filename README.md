@@ -2,17 +2,18 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/vision-dark.svg">
-  <img width="100%" alt="winky4111 · 3D Vision and Occupancy Prediction" src="./assets/vision-light.svg">
+  <img width="100%" alt="winky4111 · Occupancy Prediction and World Models" src="./assets/vision-light.svg">
 </picture>
 
-Hi, I’m **winky4111**. I’m interested in **3D scene understanding**.<br>
-How can a model tell empty space from space it can’t see?
+Hi, I’m **winky4111**. I study **occupancy prediction** and **world models**.
+
+When parts of a scene are hidden, how can a model infer which regions are occupied? As objects move, can it predict which regions will become occupied or free?
 
 ### Reproduction Notes
 
 **[STCOcc](https://github.com/lzzzzzm/STCOcc)** &nbsp;·&nbsp; 3D Occupancy Prediction
 
-While reproducing STCOcc, I looked into how data loading and visibility masks affect `mIoU`.
+While reproducing STCOcc, I looked into whether data loading and visibility masks could explain the gap between my `mIoU` and the reported result.
 
 <details>
 <summary>Setup and discussion</summary>
@@ -26,4 +27,4 @@ My run reached 41.9 mIoU, compared with 44.6 in the paper.
 
 ### Reading List
 
-**[Paper-Notes](https://github.com/winky4111/Paper-Notes)** &nbsp;·&nbsp; A collection of AI paper summaries I bookmarked, organized by conference and research area.
+**[Paper-Notes](https://github.com/winky4111/Paper-Notes)** &nbsp;·&nbsp; My fork of a collection of AI paper summaries organized by conference and research area.
