@@ -9,6 +9,10 @@ Hi, I’m **winky4111**, a graduate student researching **occupancy prediction**
 
 Imagine a bus blocking the view of a pedestrian at a crosswalk. Can a model use earlier observations to infer where the pedestrian is now and predict which parts of the road they might occupy over the next few seconds?
 
+### Tech Stack
+
+![Python](./assets/stack/python.svg) ![PyTorch](./assets/stack/pytorch.svg) ![Linux](./assets/stack/linux.svg) ![Docker](./assets/stack/docker.svg)
+
 ### Reproduction Notes
 
 **[STCOcc](https://github.com/lzzzzzm/STCOcc)** &nbsp;·&nbsp; 3D Occupancy Prediction
