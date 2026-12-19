@@ -2,12 +2,12 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/vision-zh-dark.svg">
-  <img width="100%" alt="winky4111 · 占据预测与世界模型" src="./assets/vision-zh-light.svg">
+  <img width="100%" alt="winky4111 · 占据预测与自动驾驶世界模型" src="./assets/vision-zh-light.svg">
 </picture>
 
-你好，我是 **winky4111**。我的研究方向是**占据预测**和**世界模型**。
+你好，我是 **winky4111**。我的研究方向是**占据预测**和**自动驾驶世界模型**。
 
-场景中有遮挡时，模型如何判断哪些空间已被占据？当物体移动时，模型能否预测哪些区域将被占据，哪些会空出来？
+一辆公交车挡住了斑马线上的行人。模型能否根据遮挡前的观测，推断行人此刻的位置，并预测接下来几秒内行人可能占据哪些路面区域？
 
 ### 复现实验
 

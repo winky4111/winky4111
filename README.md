@@ -2,12 +2,12 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/vision-dark.svg">
-  <img width="100%" alt="winky4111 · Occupancy Prediction and World Models" src="./assets/vision-light.svg">
+  <img width="100%" alt="winky4111 · Occupancy Prediction and World Models for Autonomous Driving" src="./assets/vision-light.svg">
 </picture>
 
-Hi, I’m **winky4111**. I study **occupancy prediction** and **world models**.
+Hi, I’m **winky4111**. I study **occupancy prediction** and **world models for autonomous driving**.
 
-When parts of a scene are hidden, how can a model infer which regions are occupied? As objects move, can it predict which regions will become occupied or free?
+Imagine a bus blocking the view of a pedestrian at a crosswalk. Can a model use earlier observations to infer where the pedestrian is now and predict which parts of the road they might occupy over the next few seconds?
 
 ### Reproduction Notes
 
