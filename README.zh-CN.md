@@ -11,6 +11,15 @@
 
 一辆公交车挡住了斑马线上的行人。模型能否根据遮挡前的观测，推断行人此刻的位置，并预测接下来几秒内行人可能占据哪些路面区域？
 
+### 研究工作 · 三维占据预测
+
+在这项研究中，我们结合单帧图像中的深度线索和连续帧之间的视差，估计物体的远近。随后，我们融合不同时刻的鸟瞰特征，判断三维网格中哪些格子当前被占据，以及占据它们的是车辆、树木还是其他物体。
+
+<picture>
+  <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/research/scene.gif">
+  <img width="100%" alt="原理示意图，同一条街道从相机视角转为鸟瞰视角，再用三维网格表示橙色车辆和绿色树木。" src="./assets/research/scene.png">
+</picture>
+
 ### 技术栈
 
 ![Python](./assets/stack/python.svg) ![PyTorch](./assets/stack/pytorch.svg) ![Linux](./assets/stack/linux.svg) ![Docker](./assets/stack/docker.svg)

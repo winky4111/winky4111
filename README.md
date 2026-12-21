@@ -11,6 +11,15 @@ Hi, I’m **winky4111**, a graduate student researching **occupancy prediction**
 
 Imagine a bus blocking the view of a pedestrian at a crosswalk. Can a model use earlier observations to infer where the pedestrian is now and predict which parts of the road they might occupy over the next few seconds?
 
+### Research · 3D Occupancy Prediction
+
+To estimate how far away objects are, we combine depth cues from single images with parallax across frames. We then fuse bird’s-eye features over time to predict which cells in a 3D grid are currently occupied and what occupies them, such as a car or a tree.
+
+<picture>
+  <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/research/scene.gif">
+  <img width="100%" alt="Concept illustration showing a street in camera view, from above, and as a 3D grid with orange vehicles and green trees." src="./assets/research/scene.png">
+</picture>
+
 ### Tech Stack
 
 ![Python](./assets/stack/python.svg) ![PyTorch](./assets/stack/pytorch.svg) ![Linux](./assets/stack/linux.svg) ![Docker](./assets/stack/docker.svg)
