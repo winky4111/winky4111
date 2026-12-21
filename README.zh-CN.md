@@ -1,10 +1,10 @@
 <p align="right"><a href="https://github.com/winky4111">English</a> &nbsp;|&nbsp; <strong>简体中文</strong></p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="./assets/motion-zh-dark.svg">
-  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: no-preference)" srcset="./assets/motion-zh-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/vision-zh-dark.svg">
-  <img width="100%" alt="winky4111 · 占据预测与自动驾驶世界模型" src="./assets/vision-zh-light.svg">
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="./assets/drive/zh-dark.svg">
+  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: no-preference)" srcset="./assets/drive/zh-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/drive/zh-dark-still.svg">
+  <img width="100%" alt="winky4111 · 占据预测与自动驾驶世界模型" src="./assets/drive/zh-light-still.svg">
 </picture>
 
 你好，我是 **winky4111**，一名研究生。我的研究方向是**占据预测**和**自动驾驶世界模型**。
