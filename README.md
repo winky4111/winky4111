@@ -16,9 +16,11 @@ Imagine a bus blocking the view of a pedestrian at a crosswalk. Can a model use 
 To estimate how far away objects are, we combine depth cues from single images with parallax across frames. We then fuse bird’s-eye features over time to predict which cells in a 3D grid are currently occupied and what occupies them, such as a car or a tree.
 
 <picture>
-  <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/research/scene.gif">
-  <img width="100%" alt="Concept illustration showing a street in camera view, from above, and as a 3D grid with orange vehicles and green trees." src="./assets/research/scene.png">
+  <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/research/drive.webp">
+  <img width="100%" alt="A simulated drive above a matching 3D occupancy grid. Orange cars and a coral bus travel along the turquoise road." src="./assets/research/drive.jpg">
 </picture>
+
+<sub>Simulation · The driving view and the occupancy grid are rendered from the same 3D scene.</sub>
 
 ### Tech Stack
 

@@ -16,9 +16,11 @@
 在这项研究中，我们结合单帧图像中的深度线索和连续帧之间的视差，估计物体的远近。随后，我们融合不同时刻的鸟瞰特征，判断三维网格中哪些格子当前被占据，以及占据它们的是车辆、树木还是其他物体。
 
 <picture>
-  <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/research/scene.gif">
-  <img width="100%" alt="原理示意图，同一条街道从相机视角转为鸟瞰视角，再用三维网格表示橙色车辆和绿色树木。" src="./assets/research/scene.png">
+  <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/research/drive.webp">
+  <img width="100%" alt="上方是模拟驾驶画面，下方是同步的三维占据网格。橙色小汽车和珊瑚色公交车在青色道路上行驶。" src="./assets/research/drive.jpg">
 </picture>
+
+<sub>仿真演示 · 上方的驾驶画面和下方的占据网格由同一个三维场景同步渲染。</sub>
 
 ### 技术栈
 
