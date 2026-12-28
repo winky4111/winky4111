@@ -4,16 +4,22 @@
   <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="./assets/drive/zh-dark.svg">
   <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: no-preference)" srcset="./assets/drive/zh-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/drive/zh-dark-still.svg">
-  <img width="100%" alt="winky4111 · 占据预测与自动驾驶世界模型" src="./assets/drive/zh-light-still.svg">
+  <img width="100%" alt="winky4111 · 三维占据预测、高效三维感知与自动驾驶世界模型" src="./assets/drive/zh-light-still.svg">
 </picture>
 
-你好，我是 **winky4111**，一名研究生。我的研究方向是**占据预测**和**自动驾驶世界模型**。
+你好，我是 **winky4111**，一名研究生。我研究如何让自动驾驶车辆利用相机图像实时感知周围的三维环境。
 
-一辆公交车挡住了斑马线上的行人。模型能否根据遮挡前的观测，推断行人此刻的位置，并预测接下来几秒内行人可能占据哪些路面区域？
+### 研究方向
 
-### 研究工作 · 三维占据预测
+<p><img align="middle" width="32" height="32" src="./assets/focus/0.svg" alt=""> &nbsp; <strong>三维占据预测</strong><br>前车挡住了部分路面。如何从多视角图像判断哪些空间是空的，哪些被车辆或行人占据？</p>
 
-在这项研究中，我们结合单帧图像中的深度线索和连续帧之间的视差，估计物体的远近。随后，我们融合不同时刻的鸟瞰特征，判断三维网格中哪些格子当前被占据，以及占据它们的是车辆、树木还是其他物体。
+<p><img align="middle" width="32" height="32" src="./assets/focus/1.svg" alt=""> &nbsp; <strong>高效三维感知</strong><br>在车载算力有限的情况下，如何缩短每帧的处理时间，同时保持三维感知的准确性？</p>
+
+<p><img align="middle" width="32" height="32" src="./assets/focus/2.svg" alt=""> &nbsp; <strong>自动驾驶世界模型</strong><br>长期兴趣 · 行人被公交车挡住后，模型能否根据之前的画面，预测行人几秒后可能出现在哪里？</p>
+
+### 从相机到三维占据网格
+
+在此前的研究中，我们利用单帧图像和帧间视差估计深度，再融合不同时刻的鸟瞰特征，判断每个体素是否被占据、被什么物体占据。
 
 <picture>
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/research/drive.webp">

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="328" viewBox="0 0 1200 328" class="light zh">
-<title>winky4111 · Occupancy Prediction / World Models for Autonomous Driving · 占据预测与自动驾驶世界模型</title>
+<title>winky4111 · 3D Occupancy Prediction · Efficient 3D Perception · World Models for Autonomous Driving</title>
 <style>
 .en .cn,.zh .english,.small,.dark .dawn,.light .midnight{display:none}
 .name{fill:#f1f8ff}.topic{fill:#c4e0ff}.accent{fill:#37f6ff}
@@ -1152,12 +1152,12 @@
 <g font-family="Segoe UI,Helvetica Neue,Arial,Microsoft YaHei,PingFang SC,sans-serif">
 <g class="large">
 <text class="name" x="56" y="146" font-size="86" letter-spacing="-4" font-weight="700">winky4111<tspan class="accent" dx="8">_</tspan></text>
-<text class="topic english" x="61" y="204" font-size="27" font-weight="500">Occupancy Prediction<tspan x="61" dy="41">World Models for Autonomous Driving</tspan></text>
-<text class="topic cn" x="61" y="216" font-size="32" font-weight="500">占据预测<tspan class="accent" dx="15">/</tspan><tspan dx="15">自动驾驶世界模型</tspan></text>
+<text class="topic english" x="61" y="196" font-size="26" font-weight="500">3D Occupancy Prediction<tspan x="61" dy="39">Efficient 3D Perception</tspan><tspan x="61" dy="39">World Models for Autonomous Driving</tspan></text>
+<text class="topic cn" x="61" y="196" font-size="26" font-weight="500">三维占据预测<tspan x="61" dy="39">高效三维感知</tspan><tspan x="61" dy="39">自动驾驶世界模型</tspan></text>
 </g>
 <g class="small">
 <text class="name" x="42" y="116" font-size="94" letter-spacing="-4" font-weight="700">winky4111<tspan class="accent" dx="7">_</tspan></text>
-<text class="topic english" x="46" y="179" font-size="43" font-weight="500">Occupancy Prediction<tspan x="46" dy="53">World Models for</tspan><tspan x="46" dy="53">Autonomous Driving</tspan></text>
-<text class="topic cn" x="46" y="194" font-size="47" font-weight="500">占据预测<tspan x="46" dy="63">自动驾驶世界模型</tspan></text>
+<text class="topic english" x="46" y="161" font-size="34" font-weight="500">3D Occupancy Prediction<tspan x="46" dy="41">Efficient 3D Perception</tspan><tspan x="46" dy="41">World Models for</tspan><tspan x="46" dy="41">Autonomous Driving</tspan></text>
+<text class="topic cn" x="46" y="171" font-size="34" font-weight="500">三维占据预测<tspan x="46" dy="43">高效三维感知</tspan><tspan x="46" dy="43">自动驾驶世界模型</tspan></text>
 </g>
 </g></g></svg>

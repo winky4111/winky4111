@@ -4,16 +4,22 @@
   <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="./assets/drive/en-dark.svg">
   <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: no-preference)" srcset="./assets/drive/en-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/drive/en-dark-still.svg">
-  <img width="100%" alt="winky4111 · Occupancy Prediction and World Models for Autonomous Driving" src="./assets/drive/en-light-still.svg">
+  <img width="100%" alt="winky4111 · 3D Occupancy Prediction, Efficient 3D Perception and World Models for Autonomous Driving" src="./assets/drive/en-light-still.svg">
 </picture>
 
-Hi, I’m **winky4111**, a graduate student researching **occupancy prediction** and **world models for autonomous driving**.
+Hi, I’m **winky4111**, a graduate student studying how self-driving vehicles can build a 3D picture of their surroundings from cameras in real time.
 
-Imagine a bus blocking the view of a pedestrian at a crosswalk. Can a model use earlier observations to infer where the pedestrian is now and predict which parts of the road they might occupy over the next few seconds?
+### Research Interests
 
-### Research · 3D Occupancy Prediction
+<p><img align="middle" width="32" height="32" src="./assets/focus/0.svg" alt=""> &nbsp; <strong>3D Occupancy Prediction</strong><br>When a car blocks part of the road, how can multiple cameras help distinguish free space from areas occupied by vehicles or pedestrians?</p>
 
-To estimate how far away objects are, we combine depth cues from single images with parallax across frames. We then fuse bird’s-eye features over time to predict which cells in a 3D grid are currently occupied and what occupies them, such as a car or a tree.
+<p><img align="middle" width="32" height="32" src="./assets/focus/1.svg" alt=""> &nbsp; <strong>Efficient 3D Perception</strong><br>A moving car needs timely updates. I study how to maintain accurate 3D perception with limited compute and low latency.</p>
+
+<p><img align="middle" width="32" height="32" src="./assets/focus/2.svg" alt=""> &nbsp; <strong>World Models for Autonomous Driving</strong><br>Long-term interest · If a bus hides a pedestrian, can earlier observations help predict where they might reappear in the next few seconds?</p>
+
+### From Cameras to a 3D Occupancy Grid
+
+In earlier work, we combined single-image depth cues with parallax across frames, then fused bird’s-eye features over time to estimate whether each cell was occupied and by what.
 
 <picture>
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/research/drive.webp">
