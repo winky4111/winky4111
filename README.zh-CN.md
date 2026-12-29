@@ -7,19 +7,19 @@
   <img width="100%" alt="winky4111 · 三维占据预测、高效三维感知与自动驾驶世界模型" src="./assets/drive/zh-light-still.svg">
 </picture>
 
-你好，我是 **winky4111**，一名研究生。我研究如何让自动驾驶车辆利用相机图像实时感知周围的三维环境。
+你好，我是 **winky4111**，一名研究自动驾驶的研究生。我研究如何从车载相机画面判断**哪里可以通行，以及几秒后周围的场景会怎样变化**。
 
-### 研究方向
+### 近期工作
 
-<p><img align="middle" width="32" height="32" src="./assets/focus/0.svg" alt=""> &nbsp; <strong>三维占据预测</strong><br>前车挡住了部分路面。如何从多视角图像判断哪些空间是空的，哪些被车辆或行人占据？</p>
+<p><img align="middle" width="32" height="32" src="./assets/focus/0.svg" alt=""> &nbsp; <strong>三维占据预测</strong><br>我用同一段驾驶序列对比不同模型，把预测与真值放在相同视角下逐帧查看。这样能看出模型在哪一帧漏掉了行人，或把路边的车辆和路面连成了一片。</p>
 
-<p><img align="middle" width="32" height="32" src="./assets/focus/1.svg" alt=""> &nbsp; <strong>高效三维感知</strong><br>在车载算力有限的情况下，如何缩短每帧的处理时间，同时保持三维感知的准确性？</p>
+<p><img align="middle" width="32" height="32" src="./assets/focus/1.svg" alt=""> &nbsp; <strong>高效三维感知</strong><br>我把训练、验证和测速整理成可重复运行的实验。除了 mIoU 和 FPS，我还看最慢的那部分帧需要多久，以及推理时的显存峰值。</p>
 
-<p><img align="middle" width="32" height="32" src="./assets/focus/2.svg" alt=""> &nbsp; <strong>自动驾驶世界模型</strong><br>长期兴趣 · 行人被公交车挡住后，模型能否根据之前的画面，预测行人几秒后可能出现在哪里？</p>
+<p><img align="middle" width="32" height="32" src="./assets/focus/2.svg" alt=""> &nbsp; <strong>自动驾驶世界模型</strong><br>自车转弯时，停在路边的车也会在画面中移动。模型如何判断哪些车真的在动？我正在整理基于相机的世界模型的公开评测结果，比较它们对未来 1、2、3 秒的预测。</p>
 
-### 从相机到三维占据网格
+### 从相机画面到三维占据
 
-在此前的研究中，我们利用单帧图像和帧间视差估计深度，再融合不同时刻的鸟瞰特征，判断每个体素是否被占据、被什么物体占据。
+在此前的研究中，我们结合单帧图像中的深度线索与帧间视差，再融合不同时刻的鸟瞰特征，估计每个体素是否被占据，以及占据它的物体类别。
 
 <picture>
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/research/drive.webp">
@@ -28,25 +28,25 @@
 
 <sub>仿真演示 · 上方的驾驶画面和下方的占据网格由同一个三维场景同步渲染。</sub>
 
-### 技术栈
+### 实验笔记
 
-![Python](./assets/stack/python.svg) ![PyTorch](./assets/stack/pytorch.svg) ![Linux](./assets/stack/linux.svg) ![Docker](./assets/stack/docker.svg)
+**[同一份预测，为什么会得到不同的 IoU？](https://github.com/winky4111/winky4111/blob/main/notes/occupancy-evaluation.zh-CN.md)**
 
-### 复现实验
-
-**[STCOcc](https://github.com/lzzzzzm/STCOcc)** &nbsp;·&nbsp; 三维占据预测
-
-复现 STCOcc 时，我从数据加载和可见性掩码入手，排查实测 `mIoU` 与论文报告值之间的差距。
+用 10 个体素说明可见性掩码如何影响评分，附上我在比较精度、延迟和未来预测时使用的核对清单。
 
 <details>
-<summary>实验配置与讨论</summary>
+<summary>复现 STCOcc 时的一个问题 · 41.9 与 44.6 mIoU</summary>
 
-我用 `LoadOccGTFromFileCVPR2023` 加载标注，启用了 `ignore_invisible` 和 `load_mask`。实测 mIoU 为 41.9，论文报告值为 44.6。
+我用 `LoadOccGTFromFileCVPR2023` 加载标注，启用了 `ignore_invisible` 和 `load_mask`。实测 mIoU 为 41.9，论文报告值为 44.6。作者建议先把不同尺度的训练标签可视化，检查降采样后是否丢失了过多有效体素，再比较不同轮次的检查点。
 
-[查看我向作者提出的问题 →](https://github.com/lzzzzzm/STCOcc/issues/17)
+[查看 GitHub 讨论 →](https://github.com/lzzzzzm/STCOcc/issues/17)
 
 </details>
 
+### 常用工具
+
+![Python](./assets/stack/python.svg) ![PyTorch](./assets/stack/pytorch.svg) ![Linux](./assets/stack/linux.svg) ![Docker](./assets/stack/docker.svg)
+
 ### 阅读收藏
 
-**[Paper-Notes](https://github.com/winky4111/Paper-Notes)** &nbsp;·&nbsp; 我复刻的 AI 论文解读合集，按会议和研究方向整理。
+**[Paper-Notes](https://github.com/winky4111/Paper-Notes)** &nbsp;·&nbsp; 我收藏的 AI 论文解读合集（Fork），按会议和研究方向整理。

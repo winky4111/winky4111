@@ -7,19 +7,19 @@
   <img width="100%" alt="winky4111 · 3D Occupancy Prediction, Efficient 3D Perception and World Models for Autonomous Driving" src="./assets/drive/en-light-still.svg">
 </picture>
 
-Hi, I’m **winky4111**, a graduate student studying how self-driving vehicles can build a 3D picture of their surroundings from cameras in real time.
+Hi, I’m **winky4111**, a graduate student working on autonomous driving. I use onboard cameras to study **which parts of the road are clear now and how the scene will change in the next few seconds**.
 
-### Research Interests
+### Current work
 
-<p><img align="middle" width="32" height="32" src="./assets/focus/0.svg" alt=""> &nbsp; <strong>3D Occupancy Prediction</strong><br>When a car blocks part of the road, how can multiple cameras help distinguish free space from areas occupied by vehicles or pedestrians?</p>
+<p><img align="middle" width="32" height="32" src="./assets/focus/0.svg" alt=""> &nbsp; <strong>3D occupancy prediction</strong><br>I compare models on the same drive, viewing each prediction beside the ground truth from a fixed angle. This makes it easier to spot when a pedestrian disappears from a prediction or a parked car blends into the road.</p>
 
-<p><img align="middle" width="32" height="32" src="./assets/focus/1.svg" alt=""> &nbsp; <strong>Efficient 3D Perception</strong><br>A moving car needs timely updates. I study how to maintain accurate 3D perception with limited compute and low latency.</p>
+<p><img align="middle" width="32" height="32" src="./assets/focus/1.svg" alt=""> &nbsp; <strong>Efficient 3D perception</strong><br>I build repeatable training, evaluation and timing workflows. Alongside mIoU and FPS, I track how long the slowest frames take and how much GPU memory inference needs at its peak.</p>
 
-<p><img align="middle" width="32" height="32" src="./assets/focus/2.svg" alt=""> &nbsp; <strong>World Models for Autonomous Driving</strong><br>Long-term interest · If a bus hides a pedestrian, can earlier observations help predict where they might reappear in the next few seconds?</p>
+<p><img align="middle" width="32" height="32" src="./assets/focus/2.svg" alt=""> &nbsp; <strong>World models for autonomous driving</strong><br>I’m organizing published camera-based forecasts by horizon, starting with 1, 2 and 3 seconds. When the car turns, even parked vehicles move across the image. How can a model tell which objects are actually moving?</p>
 
-### From Cameras to a 3D Occupancy Grid
+### From cameras to a 3D occupancy grid
 
-In earlier work, we combined single-image depth cues with parallax across frames, then fused bird’s-eye features over time to estimate whether each cell was occupied and by what.
+In earlier work, we combined single-image depth cues with parallax across frames, then fused bird’s-eye features over time to estimate which voxels were occupied and what occupied them.
 
 <picture>
   <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/research/drive.webp">
@@ -28,25 +28,24 @@ In earlier work, we combined single-image depth cues with parallax across frames
 
 <sub>Simulation · The driving view and the occupancy grid are rendered from the same 3D scene.</sub>
 
-### Tech Stack
+### Research notes
 
-![Python](./assets/stack/python.svg) ![PyTorch](./assets/stack/pytorch.svg) ![Linux](./assets/stack/linux.svg) ![Docker](./assets/stack/docker.svg)
+**[Same predictions, different IoU. What changed?](https://github.com/winky4111/winky4111/blob/main/notes/occupancy-evaluation.md)**
 
-### Reproduction Notes
-
-**[STCOcc](https://github.com/lzzzzzm/STCOcc)** &nbsp;·&nbsp; 3D Occupancy Prediction
-
-While reproducing STCOcc, I looked into whether data loading and visibility masks could explain the gap between my `mIoU` and the reported result.
+A ten-voxel example shows how a visibility mask affects the score. I also share my checklist for comparing accuracy, latency and forecasting horizons.
 
 <details>
-<summary>Setup and discussion</summary>
+<summary>Reproducing STCOcc · 41.9 vs. 44.6 mIoU</summary>
 
-I used `LoadOccGTFromFileCVPR2023` with `ignore_invisible` and `load_mask` enabled.
-My run reached 41.9 mIoU, compared with 44.6 in the paper.
+I used `LoadOccGTFromFileCVPR2023` with `ignore_invisible` and `load_mask` enabled. My run reached 41.9 mIoU, compared with 44.6 in the paper. The authors suggested visualizing training labels at each scale to check for excessive loss of valid voxels during downsampling, then comparing checkpoints from different epochs.
 
-[Read my question on GitHub →](https://github.com/lzzzzzm/STCOcc/issues/17)
+[Read the GitHub discussion →](https://github.com/lzzzzzm/STCOcc/issues/17)
 
 </details>
+
+### Tools
+
+![Python](./assets/stack/python.svg) ![PyTorch](./assets/stack/pytorch.svg) ![Linux](./assets/stack/linux.svg) ![Docker](./assets/stack/docker.svg)
 
 ### Reading List
 
