@@ -30,6 +30,12 @@
 
 ### 实验笔记
 
+**[占据预测｜把车认成卡车，和把车认成空气](https://github.com/winky4111/winky4111/blob/main/notes/occupancy-papers.zh-CN.md)**
+从 FlashOCC 到 STCOcc，结合复现看高度、深度和类别错误怎样影响评分。
+
+**[占据世界模型｜车转弯时，路边的车动了吗？](https://github.com/winky4111/winky4111/blob/main/notes/world-models.zh-CN.md)**
+对照 SparseWorld、SparseWorld-TC 和 PersistWorld，拆开看自车运动、场景记忆和未来预测。
+
 **[同一份预测，为什么会得到不同的 IoU？](https://github.com/winky4111/winky4111/blob/main/notes/occupancy-evaluation.zh-CN.md)**
 
 用 10 个体素说明可见性掩码如何影响评分，附上我在比较精度、延迟和未来预测时使用的核对清单。

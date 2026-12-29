@@ -30,6 +30,12 @@ In earlier work, we combined single-image depth cues with parallax across frames
 
 ### Research notes
 
+**[Occupancy prediction · A truck, a car, or empty space?](https://github.com/winky4111/winky4111/blob/main/notes/occupancy-papers.md)**
+From FlashOCC to STCOcc, how I separate height, depth and class errors during reproduction.
+
+**[Occupancy world models · Did the parked car move?](https://github.com/winky4111/winky4111/blob/main/notes/world-models.md)**
+Reading SparseWorld, SparseWorld-TC and PersistWorld through ego motion, memory and forecasting.
+
 **[Same predictions, different IoU. What changed?](https://github.com/winky4111/winky4111/blob/main/notes/occupancy-evaluation.md)**
 
 A ten-voxel example shows how a visibility mask affects the score. I also share my checklist for comparing accuracy, latency and forecasting horizons.
